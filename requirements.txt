@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+pandas
+numpy
+scikit-learn
+scipy
+statsmodels
+plotly
+streamlit
+Pillow
