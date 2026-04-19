@@ -1,5 +1,6 @@
 import pandas as pd
 import streamlit as st
+from PIL import Image
 
 from agent import (
     cluster, detect_mode, hypothesize, narrate,
@@ -8,7 +9,8 @@ from agent import (
 from charts import biomarker_box, biomarker_gauge, cluster_scatter, equity_bars
 from components import draw_pipeline_timeline
 
-st.set_page_config(page_title="pulseAI", page_icon="🩺", layout="wide", initial_sidebar_state="collapsed")
+_favicon = Image.open("assets/pulseailogo.png") if __import__("os").path.exists("assets/pulseailogo.png") else "🩺"
+st.set_page_config(page_title="pulseAI", page_icon=_favicon, layout="wide", initial_sidebar_state="collapsed")
 
 st.markdown("""
 <style>
