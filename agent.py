@@ -28,7 +28,13 @@ REFERENCE_RANGES = {
     "potassium": (3.5,  5.0,  "mEq/L"),
     "alt":       (7,    56,   "U/L"),
     "ast":       (10,   40,   "U/L"),
-    "tsh":       (0.4,  4.0,  "mIU/L"),
+    "tsh":                  (0.4,  4.0,   "mIU/L"),
+    # Apple Watch metrics
+    "resting_heart_rate":   (60,   100,   "bpm"),
+    "heart_rate_variability": (20, 200,   "ms"),
+    "spo2":                 (95,   100,   "%"),
+    "respiratory_rate":     (12,   20,    "breaths/min"),
+    "vo2_max":              (18,   None,  "mL/kg/min"),
 }
 
 DEMOGRAPHIC_COLS = {"age", "sex", "race_ethnicity", "ethnicity", "race", "gender"}
